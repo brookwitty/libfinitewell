@@ -7,22 +7,15 @@ void product_range() {
     (void)acc;
 }
 
-void count_zeros() {
-    int n = 102030;
-    int zeros = 0;
-    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
-    (void)zeros;
-}
-
 extern "C" int golden_ripple();
 extern "C" void sable_summit();
 extern "C" void serene_compass();
 
 int main() {
     product_range();
-    count_zeros();
     sable_summit();
     serene_compass();
+    return golden_ripple();
     return golden_ripple();
     return golden_ripple();
     return golden_ripple();
