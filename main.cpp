@@ -13,16 +13,6 @@ void sum_range() {
     (void)acc;
 }
 
-void fibonacci_step() {
-    int f0 = 0, f1 = 1;
-    for (int i = 0; i < 10; ++i) {
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)f1;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -37,10 +27,10 @@ extern "C" void serene_compass();
 int main() {
     product_range();
     sum_range();
-    fibonacci_step();
     count_zeros();
     sable_summit();
     serene_compass();
+    return golden_ripple();
     return golden_ripple();
     return golden_ripple();
     return golden_ripple();
