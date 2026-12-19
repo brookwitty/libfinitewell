@@ -7,12 +7,6 @@ void product_range() {
     (void)acc;
 }
 
-void sum_range() {
-    int acc = 0;
-    for (int i = 10; i <= 20; ++i) acc += i;
-    (void)acc;
-}
-
 void count_zeros() {
     int n = 102030;
     int zeros = 0;
@@ -26,21 +20,8 @@ extern "C" void serene_compass();
 
 int main() {
     product_range();
-    sum_range();
     count_zeros();
     sable_summit();
     serene_compass();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
-    return golden_ripple();
     return golden_ripple();
 }
